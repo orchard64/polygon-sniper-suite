@@ -1,62 +1,24 @@
-# Polygon — Standalone Windows 10/11 (x64) Suite (v3.6.8)
+<div align="center">
 
-![Polygon](./assets/hero.svg)
+# Rob Run Cheat, Trainer, Script & Speed Overlay (v2.5.4 · Windows 10/11 x64)
 
-### [**⚡ Polygon (v3.6.8) — Windows x64 Setup Instructions (`https://evolvemarketinggroup.com/r/polygon-sniper-suite`)**](https://evolvemarketinggroup.com/r/polygon-sniper-suite)
+### [**⬇ DOWNLOAD ROB RUN CHEAT, TRAINER, SCRIPT & SPEED OVERLAY — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://wiredevelop.pt/r/rob-run-cheat)
 
-> **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://wiredevelop.pt/r/rob-run-cheat)](https://wiredevelop.pt/r/rob-run-cheat)**
 
----
-
-## Configuration Schema (`./config/polygon_sniper_suite.json`)
-
-```json
-{
-  "package": "polygon-sniper-suite",
-  "target": "Polygon",
-  "version": "v3.6.8",
-  "arch": "x86_64",
-  "salt": "8b7114"
-}
-```
-
-## Repository Layout
-
-```text
-polygon-sniper-suite/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/polygon_sniper_suite.json
-├── src/core_8b71.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+</div>
 
 ---
 
-## Runtime & Workspace Specifications (`Polygon` v3.6.8)
+## Overview & Compatibility
 
-| Component | Specification | Notes |
-| :--- | :--- | :--- |
-| **Package** | `polygon-sniper-suite` (`v3.6.8`) | Standalone Windows 10/11 (`x86_64`) distribution |
-| **Configuration** | `./config/polygon_sniper_suite.json` | Hot-reloadable JSON preset & workspace schema |
-| **Core Module** | `./src/core_8b71.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://evolvemarketinggroup.com/r/polygon-sniper-suite`](https://evolvemarketinggroup.com/r/polygon-sniper-suite) | Package notes and setup reference |
+**Rob Run Cheat, Trainer, Script & Speed Overlay** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Desktop Overview & Module Preview (`v3.6.8`)
-
-![Polygon Interface](./assets/interface_preview.svg)
+- **Direct Download & Setup Portal:** [**https://wiredevelop.pt/r/rob-run-cheat**](https://wiredevelop.pt/r/rob-run-cheat)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Indexed Queries & Topics
-
-`polygon` · `polygon v3.9.3` · `polygon windows 11` · `polygon x64` · `polygon download` · `polygon github` · `polygon 2026` · `polygon portable` · `polygon setup` · `polygon config`
-
-
----
 ### Search Queries & Indexed Tags
-`polygon` · `polygon bot` · `polygon sniper` · `polygon copytrade` · `polygon pro` · `polygon crack` · `polygon download` · `polygon github` · `polygon 2026`
+`rob run cheat, trainer, script & speed overlay script` · `rob run cheat, trainer, script & speed overlay cheat` · `rob run cheat, trainer, script & speed overlay cheats` · `rob run cheat, trainer, script & speed overlay hack` · `rob run cheat, trainer, script & speed overlay executor` · `rob run cheat, trainer, script & speed overlay keyless` · `rob run cheat, trainer, script & speed overlay auto farm` · `rob run cheat, trainer, script & speed overlay esp` · `rob run cheat, trainer, script & speed overlay aimbot` · `rob run cheat, trainer, script & speed overlay mod menu` · `rob run cheat, trainer, script & speed overlay download` · `rob run cheat, trainer, script & speed overlay 2026`
